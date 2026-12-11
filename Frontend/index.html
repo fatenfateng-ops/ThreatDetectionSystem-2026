@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threat Detection</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Threat Detection</h1>
+    <p>Analysez des URLs et des messages suspects</p>
+  </header>
+
+  <main>
+
+    <!-- ========== PAGE 1 : ENTRÉES ========== -->
+    <div id="view-input">
+
+      <!-- Carte URL -->
+      <section class="card">
+        <div class="card-head">
+          <h2>URL</h2>
+          <button id="add-url" class="btn-plus" title="Ajouter une URL">+</button>
+        </div>
+        <div id="url-list" class="entry-list"></div>
+      </section>
+
+      <!-- Carte Message -->
+      <section class="card">
+        <div class="card-head">
+          <h2>Message</h2>
+          <button id="add-msg" class="btn-plus" title="Ajouter un message">+</button>
+        </div>
+        <div id="msg-list" class="entry-list"></div>
+      </section>
+
+      <!-- Carte CSV -->
+      <section class="card">
+        <div class="card-head">
+          <h2>Upload CSV</h2>
+          <button id="add-csv" class="btn-plus" title="Ajouter un fichier CSV">+</button>
+        </div>
+        <div id="csv-list" class="entry-list"></div>
+
+        <!-- Utilisé seulement en mode test dans le navigateur -->
+        <input type="file" id="csv-file-input" accept=".csv" class="hidden">
+      </section>
+
+      <!-- Erreurs + boutons -->
+      <p id="error-box" class="error hidden"></p>
+
+      <div class="start-wrap">
+        <button id="btn-start" class="btn primary">▶ Start Analysis</button>
+        <button id="btn-show-results" class="btn secondary hidden">Voir les résultats</button>
+      </div>
+    </div>
+
+    <!-- ========== PAGE 2 : RÉSULTATS ========== -->
+    <div id="view-results" class="hidden">
+      <div class="results-head">
+        <button id="btn-back" class="btn secondary">← Retour</button>
+        <h2>Résultats</h2>
+      </div>
+
+      <div id="results-grid" class="results-grid"></div>
+    </div>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
